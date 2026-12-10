@@ -10,4 +10,4 @@
 - `BOT_TOKEN` - Telegram 机器人的 Token
 - `CHAT_ID` - 接收通知的 Telegram 聊天 ID
 
-Last workflow run: 2026-11-10 05:23:52 UTC
+Last workflow run: 2026-12-10 12:14:15 UTC
